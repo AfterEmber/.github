@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="afterember.svg" width="160" alt="AfterEmber: a single ember under fading arcs of light">
+  <img src="afterember.svg" width="160" alt="AfterEmber: code brackets cradling a glowing ember, with one spark rising">
 </p>
 
 <h1 align="center">AfterEmber · 余烬</h1>
