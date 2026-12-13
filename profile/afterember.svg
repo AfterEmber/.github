@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="62%" r="70%">
+      <stop offset="0" stop-color="#2a1712"/>
+      <stop offset="0.55" stop-color="#160d0b"/>
+      <stop offset="1" stop-color="#0b0807"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff8a3d" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#e0502a" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#e0502a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ember" cx="46%" cy="40%" r="65%">
+      <stop offset="0" stop-color="#fff1c7"/>
+      <stop offset="0.22" stop-color="#ffc35a"/>
+      <stop offset="0.55" stop-color="#f2702d"/>
+      <stop offset="0.85" stop-color="#a8301c"/>
+      <stop offset="1" stop-color="#5c1a12"/>
+    </radialGradient>
+    <linearGradient id="arc" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ffb066"/>
+      <stop offset="1" stop-color="#ffb066" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- afterglow arcs, fading outward -->
+  <g fill="none" stroke="url(#arc)" stroke-linecap="round">
+    <path d="M150 318 A106 106 0 0 1 362 318" stroke-width="7" opacity="0.55"/>
+    <path d="M114 318 A142 142 0 0 1 398 318" stroke-width="5" opacity="0.32"/>
+    <path d="M78 318 A178 178 0 0 1 434 318" stroke-width="3.5" opacity="0.16"/>
+  </g>
+  <!-- glow -->
+  <circle cx="256" cy="318" r="120" fill="url(#halo)"/>
+  <!-- the ember: a faceted coal -->
+  <path d="M256 252 C286 256 318 276 324 304 C330 332 312 360 282 368 C262 374 240 373 222 366 C194 356 182 330 188 304 C194 278 226 248 256 252 Z" fill="url(#ember)"/>
+  <!-- facets / cracks -->
+  <g fill="none" stroke="#5c1a12" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round">
+    <path d="M232 268 L250 300 L236 336"/>
+    <path d="M250 300 L292 292"/>
+    <path d="M250 300 L278 344"/>
+  </g>
+  <!-- rising sparks -->
+  <g fill="#ffd27a">
+    <circle cx="300" cy="226" r="4" opacity="0.9"/>
+    <circle cx="226" cy="206" r="3" opacity="0.6"/>
+    <circle cx="268" cy="176" r="2.5" opacity="0.4"/>
+  </g>
+</svg>
