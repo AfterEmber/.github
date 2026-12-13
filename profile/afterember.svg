@@ -1,48 +1,60 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
-    <radialGradient id="bg" cx="50%" cy="62%" r="70%">
-      <stop offset="0" stop-color="#2a1712"/>
-      <stop offset="0.55" stop-color="#160d0b"/>
-      <stop offset="1" stop-color="#0b0807"/>
+    <radialGradient id="ground" cx="256" cy="262" r="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#24140F"/>
+      <stop offset="0.5" stop-color="#150E0C"/>
+      <stop offset="1" stop-color="#0C0908"/>
     </radialGradient>
-    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#ff8a3d" stop-opacity="0.55"/>
-      <stop offset="0.45" stop-color="#e0502a" stop-opacity="0.18"/>
-      <stop offset="1" stop-color="#e0502a" stop-opacity="0"/>
+    <radialGradient id="warmth" cx="256" cy="260" r="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF7A2A" stop-opacity="0.42"/>
+      <stop offset="0.5" stop-color="#D9441A" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#D9441A" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="ember" cx="46%" cy="40%" r="65%">
-      <stop offset="0" stop-color="#fff1c7"/>
-      <stop offset="0.22" stop-color="#ffc35a"/>
-      <stop offset="0.55" stop-color="#f2702d"/>
-      <stop offset="0.85" stop-color="#a8301c"/>
-      <stop offset="1" stop-color="#5c1a12"/>
-    </radialGradient>
-    <linearGradient id="arc" x1="0" y1="1" x2="0" y2="0">
-      <stop offset="0" stop-color="#ffb066"/>
-      <stop offset="1" stop-color="#ffb066" stop-opacity="0"/>
+    <linearGradient id="cool-l" x1="210" y1="0" x2="92" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E8753A"/>
+      <stop offset="0.55" stop-color="#A85435"/>
+      <stop offset="1" stop-color="#7A6C66"/>
     </linearGradient>
+    <linearGradient id="cool-r" x1="302" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E8753A"/>
+      <stop offset="0.55" stop-color="#A85435"/>
+      <stop offset="1" stop-color="#7A6C66"/>
+    </linearGradient>
+    <radialGradient id="coal" cx="246" cy="246" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF4D6"/>
+      <stop offset="0.18" stop-color="#FFC04D"/>
+      <stop offset="0.45" stop-color="#F2661F"/>
+      <stop offset="0.65" stop-color="#D9441A"/>
+      <stop offset="1" stop-color="#4A140B"/>
+    </radialGradient>
+    <radialGradient id="spark" cx="272" cy="150" r="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF4D6"/>
+      <stop offset="0.6" stop-color="#FFB347"/>
+      <stop offset="1" stop-color="#F2661F"/>
+    </radialGradient>
+    <radialGradient id="spark-glow" cx="272" cy="150" r="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFB347" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#FFB347" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="512" height="512" fill="url(#bg)"/>
-  <!-- afterglow arcs, fading outward -->
-  <g fill="none" stroke="url(#arc)" stroke-linecap="round">
-    <path d="M150 318 A106 106 0 0 1 362 318" stroke-width="7" opacity="0.55"/>
-    <path d="M114 318 A142 142 0 0 1 398 318" stroke-width="5" opacity="0.32"/>
-    <path d="M78 318 A178 178 0 0 1 434 318" stroke-width="3.5" opacity="0.16"/>
+
+  <rect width="512" height="512" fill="url(#ground)"/>
+  <circle cx="256" cy="260" r="175" fill="url(#warmth)"/>
+
+  <!-- code brackets: warm where they face the coal, cooling to ash at the outer turn -->
+  <g fill="none" stroke-width="38" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M190 140 L92 252 L190 364" stroke="url(#cool-l)"/>
+    <path d="M322 140 L420 252 L322 364" stroke="url(#cool-r)"/>
   </g>
-  <!-- glow -->
-  <circle cx="256" cy="318" r="120" fill="url(#halo)"/>
-  <!-- the ember: a faceted coal -->
-  <path d="M256 252 C286 256 318 276 324 304 C330 332 312 360 282 368 C262 374 240 373 222 366 C194 356 182 330 188 304 C194 278 226 248 256 252 Z" fill="url(#ember)"/>
-  <!-- facets / cracks -->
-  <g fill="none" stroke="#5c1a12" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round">
-    <path d="M232 268 L250 300 L236 336"/>
-    <path d="M250 300 L292 292"/>
-    <path d="M250 300 L278 344"/>
+
+  <!-- the coal: charred crust, live core, cracked through -->
+  <path d="M252 206 C282 204 306 226 310 254 C314 284 294 312 262 316 C232 320 206 302 202 272 C198 240 222 208 252 206 Z" fill="url(#coal)"/>
+  <g fill="none" stroke="#3D110A" stroke-opacity="0.85" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M216 226 L240 244 L256 266 L282 278 L304 296" stroke-width="8"/>
+    <path d="M256 266 L250 290 L236 304" stroke-width="6"/>
   </g>
-  <!-- rising sparks -->
-  <g fill="#ffd27a">
-    <circle cx="300" cy="226" r="4" opacity="0.9"/>
-    <circle cx="226" cy="206" r="3" opacity="0.6"/>
-    <circle cx="268" cy="176" r="2.5" opacity="0.4"/>
-  </g>
+
+  <!-- a spark lifting off: the next fire -->
+  <circle cx="272" cy="150" r="44" fill="url(#spark-glow)"/>
+  <path d="M272 128 L286 150 L272 172 L258 150 Z" fill="url(#spark)"/>
 </svg>
