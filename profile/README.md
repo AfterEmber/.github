@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="afterember.svg" width="160" alt="AfterEmber: code brackets cradling a glowing ember, with one spark rising">
+  <img src="https://raw.githubusercontent.com/AfterEmber/.github/main/profile/afterember.png" width="160" height="160" alt="AfterEmber — Kept Ember: an ivory archive shape shelters a warm copper dot">
 </p>
 
 <h1 align="center">AfterEmber · 余烬</h1>
@@ -41,6 +41,20 @@ The fire has gone out. The warmth is still here.
 > 只是安静了，仍然温热。
 > 若你需要光，就拿去吧。
 > Fork 它，点一把新的火。
+
+---
+
+### The mark · 标志
+
+**Kept Ember · 藏温**
+
+An ivory archive shape shelters a warm copper dot. The shape holds the work; the dot holds its warmth, ready for another beginning.
+
+> A quiet place for finished work. A little warmth for what comes next.
+
+象牙白的归档方印，护着一点铜橙色的余烬。方印收好旧作，暖点留住余温，等待下一次开始。
+
+> 方印藏旧事，一点留余温。
 
 ---
 
