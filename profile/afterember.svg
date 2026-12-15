@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="c2-title c2-desc">
-  <title id="c2-title">AfterEmber — Kept Ember</title>
-  <desc id="c2-desc">A rounded ivory archival square with a smooth concave corner pocket cradling a flat ember-copper circle on a dark ash-black ground.</desc>
-  <rect width="512" height="512" fill="#141210"/>
-  <g id="mark">
-    <path d="M 152 124 L 360 124 A 28 28 0 0 1 388 152 L 388 224 A 20 20 0 0 1 368 244 L 332 244 A 88 88 0 0 0 244 332 L 244 368 A 20 20 0 0 1 224 388 L 152 388 A 28 28 0 0 1 124 360 L 124 152 A 28 28 0 0 1 152 124 Z" fill="#EFE7DA"/>
-    <circle cx="332" cy="332" r="56" fill="#DE6632"/>
-  </g>
-</svg>
